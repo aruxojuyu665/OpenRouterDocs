@@ -1,0 +1,220 @@
+{
+  "copied_files": [
+    {
+      "source": "quickstart.md",
+      "destination": "quickstart.md",
+      "status": "success"
+    },
+    {
+      "source": "faq.md",
+      "destination": "faq.md",
+      "status": "success"
+    },
+    {
+      "source": "overview_principles.md",
+      "destination": "overview/principles.md",
+      "status": "success"
+    },
+    {
+      "source": "overview_models.md",
+      "destination": "overview/models.md",
+      "status": "success"
+    },
+    {
+      "source": "features_privacy-and-logging.md",
+      "destination": "features/privacy-and-logging.md",
+      "status": "success"
+    },
+    {
+      "source": "features_zdr.md",
+      "destination": "features/zdr.md",
+      "status": "success"
+    },
+    {
+      "source": "features_model-routing.md",
+      "destination": "features/model-routing.md",
+      "status": "success"
+    },
+    {
+      "source": "features_provider-routing.md",
+      "destination": "features/provider-routing.md",
+      "status": "success"
+    },
+    {
+      "source": "features_exacto-variant.md",
+      "destination": "features/exacto-variant.md",
+      "status": "success"
+    },
+    {
+      "source": "features_latency-and-performance.md",
+      "destination": "features/latency-and-performance.md",
+      "status": "success"
+    },
+    {
+      "source": "features_presets.md",
+      "destination": "features/presets.md",
+      "status": "success"
+    },
+    {
+      "source": "features_prompt-caching.md",
+      "destination": "features/prompt-caching.md",
+      "status": "success"
+    },
+    {
+      "source": "features_structured-outputs.md",
+      "destination": "features/structured-outputs.md",
+      "status": "success"
+    },
+    {
+      "source": "features_tool-calling.md",
+      "destination": "features/tool-calling.md",
+      "status": "success"
+    },
+    {
+      "source": "features_message-transforms.md",
+      "destination": "features/message-transforms.md",
+      "status": "success"
+    },
+    {
+      "source": "features_uptime-optimization.md",
+      "destination": "features/uptime-optimization.md",
+      "status": "success"
+    },
+    {
+      "source": "features_web-search.md",
+      "destination": "features/web-search.md",
+      "status": "success"
+    },
+    {
+      "source": "features_zero-completion-insurance.md",
+      "destination": "features/zero-completion-insurance.md",
+      "status": "success"
+    },
+    {
+      "source": "features_provisioning-api-keys.md",
+      "destination": "features/provisioning-api-keys.md",
+      "status": "success"
+    },
+    {
+      "source": "api-reference_overview.md",
+      "destination": "api-reference/overview.md",
+      "status": "success"
+    },
+    {
+      "source": "api-reference_streaming.md",
+      "destination": "api-reference/streaming.md",
+      "status": "success"
+    },
+    {
+      "source": "api-reference_embeddings.md",
+      "destination": "api-reference/embeddings.md",
+      "status": "success"
+    },
+    {
+      "source": "api-reference_limits.md",
+      "destination": "api-reference/limits.md",
+      "status": "success"
+    },
+    {
+      "source": "api-reference_authentication.md",
+      "destination": "api-reference/authentication.md",
+      "status": "success"
+    },
+    {
+      "source": "api-reference_parameters.md",
+      "destination": "api-reference/parameters.md",
+      "status": "success"
+    },
+    {
+      "source": "api-reference_errors.md",
+      "destination": "api-reference/errors.md",
+      "status": "success"
+    },
+    {
+      "source": "use-cases_byok.md",
+      "destination": "use-cases/byok.md",
+      "status": "success"
+    },
+    {
+      "source": "use-cases_crypto-api.md",
+      "destination": "use-cases/crypto-api.md",
+      "status": "success"
+    },
+    {
+      "source": "use-cases_oauth-pkce.md",
+      "destination": "use-cases/oauth-pkce.md",
+      "status": "success"
+    },
+    {
+      "source": "use-cases_mcp-servers.md",
+      "destination": "use-cases/mcp-servers.md",
+      "status": "success"
+    },
+    {
+      "source": "use-cases_organization-management.md",
+      "destination": "use-cases/organization-management.md",
+      "status": "success"
+    },
+    {
+      "source": "community_effect-ai-sdk.md",
+      "destination": "community/effect-ai-sdk.md",
+      "status": "success"
+    },
+    {
+      "source": "community_arize.md",
+      "destination": "community/arize.md",
+      "status": "success"
+    },
+    {
+      "source": "community_langfuse.md",
+      "destination": "community/langfuse.md",
+      "status": "success"
+    },
+    {
+      "source": "community_mastra.md",
+      "destination": "community/mastra.md",
+      "status": "success"
+    },
+    {
+      "source": "community_vercel-ai-sdk.md",
+      "destination": "community/vercel-ai-sdk.md",
+      "status": "success"
+    },
+    {
+      "source": "community_xcode.md",
+      "destination": "community/xcode.md",
+      "status": "success"
+    },
+    {
+      "source": "community_zapier.md",
+      "destination": "community/zapier.md",
+      "status": "success"
+    },
+    {
+      "source": "index.md",
+      "destination": "index.md",
+      "status": "success"
+    },
+    {
+      "source": "features_multimodal.md",
+      "destination": "features/multimodal.md",
+      "status": "success"
+    },
+    {
+      "source": "api-reference_responses-api.md",
+      "destination": "api-reference/responses-api.md",
+      "status": "success"
+    },
+    {
+      "source": "api-reference_beta-responses.md",
+      "destination": "api-reference/beta-responses.md",
+      "status": "success"
+    }
+  ],
+  "errors": [],
+  "summary": {
+    "total_files": 42,
+    "copied": 42,
+    "errors": 0
+  }
+}
